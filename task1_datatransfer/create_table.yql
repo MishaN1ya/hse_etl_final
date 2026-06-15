@@ -1,0 +1,23 @@
+CREATE TABLE transactions_v2 (
+    call_id            Utf8 NOT NULL,
+    call_time          Utf8,
+    client_id          Utf8,
+    region_code        Utf8,
+    campaign_type      Utf8,
+    call_status        Utf8,
+    client_response    Utf8,
+    duration_sec       Int32,
+    follow_up_required Bool,
+    PRIMARY KEY (call_id)
+);
+
+INSERT INTO transactions_v2
+    (call_id, call_time, client_id, region_code, campaign_type,
+     call_status, client_response, duration_sec, follow_up_required)
+VALUES
+    ("call_20260501_001", "2026-05-01 11:42:15", "client_4412", "DE-HE",
+     "credit_card_offer", "answered", "interested", 184, true);
+
+SELECT COUNT(*) AS total_rows FROM transactions_v2;
+
+SELECT * FROM transactions_v2 LIMIT 10;

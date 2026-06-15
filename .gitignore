@@ -1,0 +1,16 @@
+# Сгенерированные данные (большие, не коммитим)
+*.csv
+*.parquet
+
+# Секреты — НИКОГДА не коммить!
+*.pem
+*.crt
+*key*
+.env
+credentials*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
